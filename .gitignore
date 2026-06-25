@@ -5,7 +5,11 @@ __pycache__/
 !/input/example.png
 /models/
 /temp/
-/custom_nodes/
+/custom_nodes/*
+!/custom_nodes/ComfyUI-MimicMotion/
+!/custom_nodes/ComfyUI-MimicMotion/**
+!/custom_nodes/ComfyUI-Manager/
+!/custom_nodes/ComfyUI-Manager/**
 !custom_nodes/example_node.py.example
 extra_model_paths.yaml
 /.vs
@@ -24,3 +28,7 @@ web_custom_versions/
 filtered-openapi.yaml
 uv.lock
 .comfy_environment
+# local artifacts — do not upload
+custom_nodes.rar
+*.TEMP_MPY_wvf_snd.mp3
+mimicmotion_*.mp3
